@@ -1,0 +1,7 @@
+{
+  "name": "Intensivão 30 Dias",
+  "description": "Aplicativo de transformação física extrema com dieta agressiva, treinos pesados e jejum intermitente de 16h.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
